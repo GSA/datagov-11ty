@@ -130,7 +130,7 @@ a {
     color: #001731;
 }
 
-footer li>a {
+footer li>a:not(.usa-identifier__required-link) {
     color: #0061c9;
 }
 

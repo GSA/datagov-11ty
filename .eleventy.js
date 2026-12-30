@@ -48,6 +48,11 @@ module.exports = function (config) {
         './node_modules/@uswds/uswds/dist/js/uswds-init.js': 'assets/js/uswds-init.js',
     });
 
+    // Copy the GSA seal to the site root
+    config.addPassthroughCopy({
+        '_img/gsa-seal-white.svg': 'gsa-seal-white.svg',
+    });
+
     // Copy the favicon
     config.addPassthroughCopy({
         'favicon.ico': 'favicon.ico',

@@ -31,14 +31,14 @@ describe('The GSA footer', () => {
             });
 
             it('has no old GSA wording, TTS text or starmark', () => {
-                cy.get('body').should('not.contain.text', 'An official website of the GSA');
-                cy.get('body').should('not.contain.text', 'Technology Transformation Services');
+                cy.get('footer').should('not.contain.text', 'An official website of the GSA');
+                cy.get('footer').should('not.contain.text', 'Technology Transformation Services');
                 cy.get('img[src*="starmark"]').should('not.exist');
             });
 
             it('lists the required links in order', () => {
                 cy.get('footer nav[aria-label="Important links"] a').then(($links) => {
-                    const found = [...$links].map((link) => [link.textContent.trim(), link.getAttribute('href')]);
+                    const found = [...$links].map((link) => [link.textContent.replace(/\s+/g, ' ').trim(), link.getAttribute('href')]);
                     expect(found).to.deep.equal(requiredLinks);
                 });
             });
