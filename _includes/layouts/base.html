@@ -12,16 +12,12 @@ The home page uses wide.html layout, since it extends full width of page
 <body>
   {% include "header.html" %}
 
-  {% include "beta_banner.html" %}
-
   {% include "menu.html" primary_navigation: site.primary_navigation secondary_navigation: site.secondary_navigation
   %}
 
   {{ content }}
 
   {% include "footer.html" %}
-
-  {% include "identifier.html" %}
 
   {% comment %} SVG symbol definitions used by rendered icons. This sprite is not page content
   and should not be exposed to assistive technologies. {% endcomment %}
