@@ -16,7 +16,7 @@
     "clean": "rimraf _site",
     "cypress:open": "npx cypress open",
     "cypress:run": "npx cypress run",
-    "cypress:gh": "npx start-server-and-test http://localhost:8080 cypress:run",
+    "cypress:gh": "npm run assets:build && npx start-server-and-test http://localhost:8080 cypress:run",
     "dev": "npm run clean && npm-run-all -p dev:assets dev:serve",
     "dev:clean": "npm run clean && npm run dev",
     "dev:assets": "npm run assets:refresh && npm run assets:watch",

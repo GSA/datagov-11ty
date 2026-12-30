@@ -91,6 +91,17 @@
     display: inline;
 }
 
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    min-height: 100dvh;
+
+    > footer {
+        margin-top: auto;
+    }
+}
+
 .usa-identifier {
     &__container {
         max-width: 75rem;
@@ -130,7 +141,7 @@ a {
     color: #001731;
 }
 
-footer li>a {
+footer li>a:not(.usa-identifier__required-link) {
     color: #0061c9;
 }
 
